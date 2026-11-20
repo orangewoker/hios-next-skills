@@ -7691,6 +7691,106 @@
       "package": "packages/blender-furniture-spaces-1.0.0.zip",
       "sha256": "d3de26f6b94cc43dc91fc1ebb6634a03cae5e1637cd99782200236cb018d6f5c",
       "size": 35862
+    },
+    {
+      "id": "hios-drama-story-writing",
+      "name": "HIOS-短剧故事创作",
+      "description": "HIOS-根据题材或上稿编写人物设定、分场大纲和对白，支持续写、局部改写与互动分支。",
+      "category": "影视分镜",
+      "version": "1.0.0",
+      "package": "packages/hios-drama-story-writing-1.0.0.zip",
+      "sha256": "8fe67ac113d0118b7226aa4177235ef7964b724f65cd28f8f178868a66b1d422",
+      "size": 4519
+    },
+    {
+      "id": "hios-drama-storyboard",
+      "name": "HIOS-短剧分镜脚本",
+      "description": "HIOS-把剧本拆成包含镜号、景别、时长和画面动作的镜头清单，并编写逐镜提示词。",
+      "category": "影视分镜",
+      "version": "1.0.0",
+      "package": "packages/hios-drama-storyboard-1.0.0.zip",
+      "sha256": "fc53089fa4cb252793065e662de537a2c3d58c2288d111e6e9d78f5ea492deb8",
+      "size": 2838
+    },
+    {
+      "id": "hios-drama-storyboard-assembly",
+      "name": "HIOS-短剧分镜板编排",
+      "description": "HIOS-将已有图片或关键帧按镜头顺序和指定列数排成分镜板，不生成新图。",
+      "category": "影视分镜",
+      "version": "1.0.0",
+      "package": "packages/hios-drama-storyboard-assembly-1.0.0.zip",
+      "sha256": "a3cf7c96358efd79eeec67dd6cbd193181b3ac6321646e6bae81b94f58c9e459",
+      "size": 2807
+    },
+    {
+      "id": "hios-drama-text-to-image",
+      "name": "HIOS-短剧定妆与场景图",
+      "description": "HIOS-根据文字描述生成角色定妆图、场景图或概念图，作为后续分镜的画面参考。",
+      "category": "影视分镜",
+      "version": "1.0.0",
+      "package": "packages/hios-drama-text-to-image-1.0.0.zip",
+      "sha256": "fc0ae783fc7d00f15cf2f64bbec8535b39fd086f58142eae8b67d5789a5dd857",
+      "size": 2879
+    },
+    {
+      "id": "hios-drama-character-consistency",
+      "name": "HIOS-短剧角色一致性",
+      "description": "HIOS-以角色参考图约束后续镜头的脸型、发型与服装，让同一人物跨镜头保持可辨识。",
+      "category": "影视分镜",
+      "version": "1.0.0",
+      "package": "packages/hios-drama-character-consistency-1.0.0.zip",
+      "sha256": "9fb9103f7ba54075eb73002a4c93b1b0452afc579187b2be07d89fa8947ccde9",
+      "size": 3027
+    },
+    {
+      "id": "hios-drama-image-to-video",
+      "name": "HIOS-短剧静帧转视频",
+      "description": "HIOS-以分镜静帧作为首帧，指定人物动作、镜头运动和时长，生成单个视频镜头。",
+      "category": "影视分镜",
+      "version": "1.0.0",
+      "package": "packages/hios-drama-image-to-video-1.0.0.zip",
+      "sha256": "142179f62f91f56cf205d6d5ebfffc47b048c21a0e930f9ff7622e014efe8da4",
+      "size": 2942
+    },
+    {
+      "id": "hios-drama-text-to-video",
+      "name": "HIOS-短剧文字生成视频",
+      "description": "HIOS-没有首帧底稿时，根据场景、动作和运镜描述直接生成视频镜头。",
+      "category": "影视分镜",
+      "version": "1.0.0",
+      "package": "packages/hios-drama-text-to-video-1.0.0.zip",
+      "sha256": "b626e056d2f739398e4b955217ab663452dcc8c6f3390e428682a8f5cf437e15",
+      "size": 2653
+    },
+    {
+      "id": "hios-drama-media-processing",
+      "name": "HIOS-短剧素材后期处理",
+      "description": "HIOS-加工已有音视频和图片，支持抽关键帧、倒放、音画分离、人声分离和宫格拆图。",
+      "category": "影视分镜",
+      "version": "1.0.0",
+      "package": "packages/hios-drama-media-processing-1.0.0.zip",
+      "sha256": "a6bfc847e65833ab110af1854ed6ee6797b2bd99189ca18c4e647f3d3aa0b074",
+      "size": 3203
+    },
+    {
+      "id": "hios-drama-scene-director",
+      "name": "HIOS-短剧三维舞台调度",
+      "description": "HIOS-在三维舞台中安排人物站位、姿势和场景资产，用相机关键帧和时间线规划运镜。",
+      "category": "影视分镜",
+      "version": "1.0.0",
+      "package": "packages/hios-drama-scene-director-1.0.0.zip",
+      "sha256": "316c58ca276feabf5c55c1921f9232d5e1a060fa68b91ff31c683332e4446714",
+      "size": 3966
+    },
+    {
+      "id": "hios-drama-task-management",
+      "name": "HIOS-短剧生成任务管理",
+      "description": "HIOS-查询已有生成任务的状态、定位结果，按需确认重试或取消，避免重复提交。",
+      "category": "影视分镜",
+      "version": "1.0.0",
+      "package": "packages/hios-drama-task-management-1.0.0.zip",
+      "sha256": "20b3260f5bc6f148370cbe53c524d27669e0c09c847c120e06621e07ccff313c",
+      "size": 3279
     }
   ]
 }
