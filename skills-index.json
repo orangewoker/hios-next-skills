@@ -7791,6 +7791,16 @@
       "package": "packages/hios-drama-task-management-1.0.0.zip",
       "sha256": "20b3260f5bc6f148370cbe53c524d27669e0c09c847c120e06621e07ccff313c",
       "size": 3279
+    },
+    {
+      "id": "sketchup-modeling",
+      "name": "SketchUp 多版本 3D 建模与修改",
+      "description": "通过本地桥接操作电脑上指定版本的 SketchUp（支持 2021–2027 多版本选择）创建 3D 模型、修改当前打开的模型、视口截图验收及导出保存。标签：3D、建模、SketchUp、建筑、室内设计、家具设计、MCP。",
+      "category": "HIOS开发",
+      "version": "1.0.0",
+      "package": "packages/sketchup-modeling-1.0.0.zip",
+      "sha256": "121d05262eab8b4fc646e4b6bb2c574079db6d34c0ecb804a3cd9c722f056fcc",
+      "size": 20955
     }
   ]
 }
