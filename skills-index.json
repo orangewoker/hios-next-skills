@@ -7801,6 +7801,16 @@
       "package": "packages/sketchup-modeling-1.0.0.zip",
       "sha256": "121d05262eab8b4fc646e4b6bb2c574079db6d34c0ecb804a3cd9c722f056fcc",
       "size": 20955
+    },
+    {
+      "id": "ppt-studio",
+      "name": "PPT 视觉工坊",
+      "description": "面向 DSH 独立会话与画布右侧智能体的高级演示文稿制作工坊。读取画布文案/图片素材，协同画布生图节点或独立生图能力，编排原生可编辑文字、真实数据图表与高清 AI 配图，交付高定 PPTX 并支持分页预览与单页精修。仅需大纲或纯文案讨论时不触发导出。",
+      "category": "写作办公",
+      "version": "1.0.0",
+      "package": "packages/ppt-studio-1.0.0.zip",
+      "sha256": "9fcd4602d785ad8ad2474579f0ec37e76f9c09d4b92124d82ceb27ca0f30fa9c",
+      "size": 22725
     }
   ]
 }
