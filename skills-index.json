@@ -7811,6 +7811,16 @@
       "package": "packages/ppt-studio-1.0.0.zip",
       "sha256": "9fcd4602d785ad8ad2474579f0ec37e76f9c09d4b92124d82ceb27ca0f30fa9c",
       "size": 22725
+    },
+    {
+      "id": "script-writing",
+      "name": "对话式剧本创作",
+      "description": "以对话方式把一句话创意、故事设定或小说素材逐步整理成短剧剧本；分阶段确认方向、大纲、人物、场景、道具和分集正文，支持修改、续写、暂停恢复，完成后可交给 short-drama 制作。",
+      "category": "影视创作",
+      "version": "1.0.0",
+      "package": "packages/script-writing-1.0.0.zip",
+      "sha256": "fefe4052a1d6847069268b02338afb0ca2e8ea337d4e88eded6b046c690d4585",
+      "size": 3489
     }
   ]
 }
